@@ -89,6 +89,9 @@ export default function Home({ navigation }) {
         <Text style={[styles.title, isDarkMode && { color: '#fff' }]}>
           🔐 Password Vault
         </Text>
+        <Text style={[styles.subTitle, isDarkMode && { color: '#fff' }]}>
+          Nyvexa Tech
+        </Text>
       </View>
 
       {/* Password List */}
@@ -196,6 +199,7 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
     borderRadius: 6,
   },
+  subTitle: { fontSize: 18, fontWeight: '600', color: '#666' },
   logoutText: { color: '#fff', fontWeight: 'bold' },
   card: {
     backgroundColor: '#f5f5f5',
